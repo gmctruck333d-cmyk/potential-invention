@@ -1,0 +1,18 @@
+{
+  "name": "potential-invention",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/mobile",
+    "packages/backend"
+  ],
+  "scripts": {
+    "setup": "yarn install && yarn workspace @potential-invention/mobile setup && yarn workspace @potential-invention/backend setup",
+    "dev": "yarn workspace @potential-invention/backend dev & yarn workspace @potential-invention/mobile start",
+    "test": "yarn workspace @potential-invention/mobile test && yarn workspace @potential-invention/backend test",
+    "lint": "yarn workspace @potential-invention/mobile lint && yarn workspace @potential-invention/backend lint"
+  },
+  "devDependencies": {
+    "lerna": "^7.0.0"
+  }
+}
